@@ -1,0 +1,17 @@
+{
+ "spec": 1,
+ "name": "Night Drive Outfit",
+ "description": "Outfit (SIL Open Font License) in place of gg sans.",
+ "main": {
+  "ggsans-Normal": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-Regular.ttf",
+  "ggsans-NormalItalic": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-Regular.ttf",
+  "ggsans-Medium": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-Medium.ttf",
+  "ggsans-MediumItalic": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-Medium.ttf",
+  "ggsans-Semibold": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-SemiBold.ttf",
+  "ggsans-SemiboldItalic": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-SemiBold.ttf",
+  "ggsans-Bold": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-Bold.ttf",
+  "ggsans-BoldItalic": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-Bold.ttf",
+  "ggsans-ExtraBold": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-ExtraBold.ttf",
+  "ggsans-ExtraBoldItalic": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/fonts/Outfit-ExtraBold.ttf"
+ }
+}
