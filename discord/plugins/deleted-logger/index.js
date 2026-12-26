@@ -8,6 +8,7 @@
 
   const RED_BG = "#E5383B2E";
   const RED_BAR = "#E5383BFF";
+  const RED_TEXT = "#FF6B6E";
   const MAX_LOG = 1000;
 
   const store = plugin.storage;
@@ -101,7 +102,13 @@
           backgroundColor: RN.processColor(RED_BG),
           gutterColor: RN.processColor(RED_BAR),
         };
-        if (row.message) row.message.edited = "deleted";
+        if (row.message) {
+          row.message.edited = "deleted";
+          row.message.textColor = RN.processColor(RED_TEXT);
+        }
+        // Discord marks the row "unchanged" (0) because the message itself didn't change,
+        // so the native list wouldn't repaint it. 1 = changed: repaint now.
+        if (!row.changeType) row.changeType = 1;
       } catch (e) { logger.error("row patch failed", e); }
     }));
   } else {

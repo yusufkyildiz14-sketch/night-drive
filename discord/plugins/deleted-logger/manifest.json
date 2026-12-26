@@ -3,6 +3,6 @@
   "description": "Keeps deleted messages on screen in red and saves a log of them. Night Drive edition.",
   "authors": [{ "name": "Night Drive", "id": "0" }],
   "main": "index.js",
-  "hash": "a77d30e36cd104ba5a1e5b724304b641f28367444fe09f4e6da7db0335996eb1",
+  "hash": "9dd421bcff482afaf28e89a7637078a64b5d52eb2c352273d2a97fe18ef32d71",
   "vendetta": { "icon": "ic_message_delete" }
 }
