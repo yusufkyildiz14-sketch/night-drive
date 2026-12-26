@@ -14,52 +14,52 @@
    "#000000"
   ],
   "BACKGROUND_BASE_LOWER": [
-   "#030405",
-   "#030405"
+   "#02040A",
+   "#02040A"
   ],
   "BACKGROUND_BASE_LOW": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "BACKGROUND_SURFACE_HIGH": [
-   "#0E1013",
-   "#0E1013"
+   "#0B1322",
+   "#0B1322"
   ],
   "BACKGROUND_SURFACE_HIGHER": [
-   "#13161A",
-   "#13161A"
+   "#101B2E",
+   "#101B2E"
   ],
   "BACKGROUND_SURFACE_HIGHEST": [
-   "#191C21",
-   "#191C21"
+   "#16243B",
+   "#16243B"
   ],
   "BACKGROUND_SECONDARY_ALT": [
-   "#0B0C0F",
-   "#0B0C0F"
+   "#08101D",
+   "#08101D"
   ],
   "BG_SURFACE_RAISED": [
-   "#121418",
-   "#121418"
+   "#0F1A2C",
+   "#0F1A2C"
   ],
   "HOME_BACKGROUND": [
    "#000000",
    "#000000"
   ],
   "PANEL_BG": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "CHANNEL_BACKGROUND_DEFAULT": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "MODAL_BACKGROUND": [
-   "#0A0B0E",
-   "#0A0B0E"
+   "#07101E",
+   "#07101E"
   ],
   "MODAL_FOOTER_BACKGROUND": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "CARD_BACKGROUND_DEFAULT": [
    "#0D0F12",
@@ -150,12 +150,12 @@
    "#E5383B"
   ],
   "CHANNELTEXTAREA_BACKGROUND": [
-   "#101215",
-   "#101215"
+   "#0D1628",
+   "#0D1628"
   ],
   "INPUT_BACKGROUND_DEFAULT": [
-   "#0E1013",
-   "#0E1013"
+   "#0B1322",
+   "#0B1322"
   ],
   "INPUT_BORDER_DEFAULT": [
    "#FFFFFF1A",
@@ -190,16 +190,16 @@
    "#FFFFFF"
   ],
   "TEXT_DEFAULT": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ],
   "TEXT_SUBTLE": [
-   "#B4BAC2",
-   "#B4BAC2"
+   "#A9BDD8",
+   "#A9BDD8"
   ],
   "TEXT_MUTED": [
-   "#7D838C",
-   "#7D838C"
+   "#6F86A6",
+   "#6F86A6"
   ],
   "MOBILE_TEXT_HEADING_PRIMARY": [
    "#FFFFFF",
@@ -242,8 +242,8 @@
    "#E5383B"
   ],
   "TEXT_STATUS_OFFLINE": [
-   "#7D838C",
-   "#7D838C"
+   "#6F86A6",
+   "#6F86A6"
   ],
   "TEXT_VOICE_CONNECTED": [
    "#4CD964",
@@ -258,12 +258,12 @@
    "#FF6B6E"
   ],
   "APP_MESSAGE_EMBED_SECONDARY_TEXT": [
-   "#B4BAC2",
-   "#B4BAC2"
+   "#A9BDD8",
+   "#A9BDD8"
   ],
   "CHANNELS_DEFAULT": [
-   "#8A9099",
-   "#8A9099"
+   "#8EA4C4",
+   "#8EA4C4"
   ],
   "ICON_STRONG": [
    "#FFFFFF",
@@ -350,8 +350,8 @@
    "#9AA0A9"
   ],
   "INTERACTIVE_TEXT_HOVER": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ],
   "INTERACTIVE_TEXT_ACTIVE": [
    "#FFFFFF",
@@ -362,8 +362,8 @@
    "#9AA0A9"
   ],
   "INTERACTIVE_ICON_HOVER": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ],
   "INTERACTIVE_ICON_ACTIVE": [
    "#FFFFFF",
@@ -490,8 +490,8 @@
    "#FFFFFF24"
   ],
   "CONTROL_SECONDARY_TEXT_DEFAULT": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ],
   "CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT": [
    "#E5383B",
@@ -626,8 +626,8 @@
    "#1F2328"
   ],
   "REDESIGN_BUTTON_TERTIARY_TEXT": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ],
   "REDESIGN_BUTTON_TERTIARY_PRESSED_TEXT": [
    "#FFFFFF",
@@ -698,8 +698,8 @@
    "#1A1D22"
   ],
   "BADGE_SECONDARY_TEXT": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ],
   "BADGE_SECONDARY_BORDER": [
    "#FFFFFF1A",
@@ -794,44 +794,44 @@
    "#4CD9644C"
   ],
   "BACKGROUND_PRIMARY": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "BACKGROUND_SECONDARY": [
-   "#030405",
-   "#030405"
+   "#02040A",
+   "#02040A"
   ],
   "BACKGROUND_TERTIARY": [
    "#000000",
    "#000000"
   ],
   "BACKGROUND_FLOATING": [
-   "#0E1013",
-   "#0E1013"
+   "#0B1322",
+   "#0B1322"
   ],
   "BACKGROUND_MOBILE_PRIMARY": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "BACKGROUND_MOBILE_SECONDARY": [
-   "#030405",
-   "#030405"
+   "#02040A",
+   "#02040A"
   ],
   "CHAT_BACKGROUND": [
-   "#07080A",
-   "#07080A"
+   "#050A14",
+   "#050A14"
   ],
   "HEADER_PRIMARY": [
    "#FFFFFF",
    "#FFFFFF"
   ],
   "HEADER_SECONDARY": [
-   "#B4BAC2",
-   "#B4BAC2"
+   "#A9BDD8",
+   "#A9BDD8"
   ],
   "TEXT_NORMAL": [
-   "#E6E8EB",
-   "#E6E8EB"
+   "#E4ECF7",
+   "#E4ECF7"
   ]
  },
  "rawColors": {
@@ -1115,5 +1115,10 @@
   "OPACITY_BLURPLE_92": "#1C69D4EB",
   "OPACITY_BLURPLE_96": "#1C69D4F5",
   "OPACITY_BLURPLE_1": "#1C69D403"
+ },
+ "background": {
+  "url": "https://yusufkyildiz14-sketch.github.io/night-drive/discord/bg.jpg?v=3",
+  "blur": 0,
+  "alpha": 0.8
  }
 }
